@@ -10,7 +10,7 @@
 ```sh
 ​
 const Gavin = {
-    Programming: ["Javascript", "Typescript", "Python", "Java", "Typescript", "C#","C++","SQL","Go"],
+    Programming: ["Javascript", "Typescript", "Python", "Java", "C#","C++","SQL","Go"],
     tech: {
         mobile: ["React Native", "Flutter", "Wechat mini program", "Taro", "ios", "electron"],
         backEnd: ["Node.js", "ASP.NET", "Express", "SpringBoot", "Django", "Flask"],
