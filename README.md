@@ -15,7 +15,7 @@ const Gavin = {
         mobile: ["React Native", "Flutter", "Wechat mini program", "Taro", "ios", "electron"],
         backEnd: ["Node.js", "ASP.NET", "Express", "SpringBoot", "Django", "Flask"],
         frontEnd: ["React.js","Next.js", "Redux", "Flutter", "Bootstrap", "React Native","Angular.js"],
-        devOps: ["Docker🐳","Git🦊","Maven","K8s"],
+        devOps: ["Docker🐳","Git","Maven","K8s"],
         databases: ["MongoDB", "MySql", "SQLite","Neon","Firebase","Supabase"],
         misc: ["Socket.IO", "GraphQL", "SendGrid","Appwrite"]
     },
